@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Camera Off Filter</string>
+    <string-array name="xposed_scope">
+        <item>android</item>
+        <item>com.android.camera</item>
+        <item>org.codeaurora.snapcam</item>
+        <item>com.android.camera2</item>
+    </string-array>
+</resources>
