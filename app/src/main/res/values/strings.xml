@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Aosp Camera Off</string>
+    <string name="xposed_description">Hides non-primary camera sensors by filtering CameraManager.getCameraIdList() to return only camera ID 0.</string>
+    <string name="module_info">Enable this module in LSPosed Manager and select target apps (system camera, framework, or all camera apps).</string>
+</resources>
