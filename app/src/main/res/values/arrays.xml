@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Empty scope = hook all apps; enable desired packages in LSPosed Manager -->
+    <string-array name="xposed_scope" />
+</resources>

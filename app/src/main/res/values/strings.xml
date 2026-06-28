@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Camera Filter</string>
+    <string name="xposed_description">Hides all camera IDs except the main camera (0) to prevent crashes on devices with missing physical sensors.</string>
+</resources>
