@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Empty scope = user selects target apps in LSPosed Manager -->
+    <string-array name="xposed_scope" />
+</resources>
